@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Paras Hospital Suspension
+  structure:
+    - type: space
+      key: paras-hospital-suspension
+      title: Paras Hospital Suspension
+      path: paras-hospital-suspension
+      default: true
+      content:
+        directory: ./
